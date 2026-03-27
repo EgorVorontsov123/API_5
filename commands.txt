@@ -1,0 +1,12 @@
+получить один контакт
+curl http://localhost:3000/contacts/1
+
+добавить контакт
+curl -X POST -H "Content-Type: application/json" -d "{\"name\":\"Анна Смирнова\",\"phone\":\"+7-900-333-33-33\"}" http://localhost:3000/contacts
+
+обновить контакт
+curl -X PUT -H "Content-Type: application/json" -d "{\"name\":\"Анна Смирнова\",\"phone\":\"+7-900-999-99-99\"}" http://localhost:3000/contacts/3
+
+удалить контакт
+curl -X DELETE http://localhost:3000/contacts/3
+
